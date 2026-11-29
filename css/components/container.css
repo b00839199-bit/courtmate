@@ -1,0 +1,21 @@
+/* Responsive container */
+.container {
+  width: 900px;
+  margin: 0px auto;
+  padding: 40px 0px;
+}
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}

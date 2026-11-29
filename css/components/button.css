@@ -1,0 +1,17 @@
+/* Primary button (works on <a> and <button>) */
+.btn-blue {
+  display: inline-block;
+  background-color: #1f4fd8;
+  color: white;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 24px;
+  margin: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn-blue:hover {
+  background-color: #163ba6;
+}
